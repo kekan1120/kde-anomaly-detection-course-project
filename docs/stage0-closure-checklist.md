@@ -33,7 +33,7 @@
 | A | B | 数据生成协议、划分、参数网格、指标定义 | ✅（A 已交叉核对 `config_ref.json`） |
 | B | C | 实现与复现、分数方向、种子与运行日志 | ✅（B 的审计脚本已审 C，12 项 PASS） |
 | C | D | 图表、结论与数值、论文整合 | ✅（2026-11-27 完成两轮复核：`06_paper/c_review_of_D.md` + 脚本 `04_code/review_D_numbers.py` 34 项全 PASS；提出 7 条修改并逐条复验关闭；数值层 0 错误、0 跨版本混用） |
-| D | A | 理论与公式、文献引用、问题与假设 | 🟡 **部分由 C 完成**：C 已审 A 的《研究问题与假设》《术语表》（`docs/c_review_of_questions_and_glossary.md`，含 3 条实质错误与签字口径）；D 的复核待执行（不阻塞提交，已在 `docs/action-items-for-team.md` 第 2 项） |
+| D | A | 理论与公式、文献引用、问题与假设 | ✅ D 已复核（`06_paper/d_review_of_A.md`）；另 C 亦审过 A 的《研究问题与假设》《术语表》（`docs/c_review_of_questions_and_glossary.md`） |
 
 ### 2.3 四人确认
 
@@ -99,7 +99,7 @@ B 已逐项读完 `research-questions-hypotheses.md`、`glossary.md` 与 `04_cod
 
 | 动作 | 责任人 | 阻塞下游 |
 |---|---|---|
-| 填写本清单 2.3 / 三 的确认与核准 | C | 阶段 0 关闭 |
-| 建 `member_B.md` 真实回合 | B | 55 分记录项 |
-| ~~补 B、C 会话分享链接及 B 真实回合~~ | ~~B、C~~ | ✅ 已完成（B 于 2026-11-27 补填 7 回合与导出凭证）|
+| 填写本清单 2.3 / 三 的确认与核准 | 已完成（C、D 已签） | 阶段 0 关闭 |
+| 建 `member_B.md` 真实回合 | B | ✅ 已完成 |
+| 补 B、C 会话凭证 | B、C | ✅ 已完成（DSH 导出凭证已入库） |
 | 关闭后同步状态 | A | 阶段 1 正式启动 |
