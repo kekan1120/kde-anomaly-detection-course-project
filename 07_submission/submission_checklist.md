@@ -45,7 +45,7 @@
 ## 3. 阶段 0 与协作闭环
 
 - [x] A/B/C/D 在 `stage0-closure-checklist.md` 2.3 与三 全签
-- [x] 互审闭环：A 审 B、B 审 C、C 审 D、D 审 A（均有证据文件）
+- [x] 互审（如实）：A 审 B ✅、B 审 C ✅、C 审 D ✅（`06_paper/c_review_of_D.md`）、C 审 A ✅（`docs/c_review_of_questions_and_glossary.md`）；**D 审 A 待执行**（不阻塞提交，见 `docs/action-items-for-team.md` 第 2 项）
 - [x] 组长确认 v1.0 far-only 主结果口径（`PROJECT_STATUS.md`）
 - [x] B-v1.1 已签署；C 正式 v1.1 结果已产出（`05_results/main_v1_1_near/`），未覆盖 v1.0 冻结结果
 - [x] GitHub 工作树干净、提交文件可打开
