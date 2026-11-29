@@ -7,9 +7,9 @@
 
 | 文件 | 内容 | 大小 | 状态 |
 |---|---|---|---|
-| `07_submission/topic_report.pdf` | 专题探究论文 PDF（**16 页**，7 图 4 表，公式 OMML 渲染、页码齐全） | 833 KB | ✅ **推荐提交** |
+| `07_submission/topic_report.pdf` | 专题探究论文 PDF（**16 页**，7 图 4 表，公式 OMML 渲染、页码齐全） | 839 KB | ✅ **推荐提交** |
 | `07_submission/human_ai_process_record.pdf` | 人机协作流程记录 PDF（38 页，四成员完整记录） | 675 KB | ✅ **推荐提交** |
-| `07_submission/topic_report.docx` | 论文 Word 源（中文图、宋体/Times New Roman、页码） | 488 KB | ✅ 可编辑备用 |
+| `07_submission/topic_report.docx` | 论文 Word 源（中文图、宋体/Times New Roman、页码） | 474 KB | ✅ 可编辑备用 |
 | `07_submission/human_ai_process_record.docx` | 流程记录 Word 源 | 62 KB | ✅ 可编辑备用 |
 
 > 生成链：`build_submission.py`（md→docx）→ `polish_docx.py`（字体/页码）→ office 工具（docx→pdf）。
@@ -26,7 +26,7 @@
 - [x] 图 1–7 文件、图注、轴名、参数齐全（含 3 个子智能体检查修正：图 6 轴名、正文图引用）
 - [x] 图表数字可由 CSV/JSON 重建
 - [x] H1–H4 均有支持/推翻条件与实际判定；H4 未把测试最优带宽写成事前选参
-- [x] 讨论含 v1.0 far-only 主结果、合成数据与高维/超参数局限；附录含 v1.1 版本边界说明
+- [x] 讨论含 v1.0 far-only 主结果、合成数据与高维/超参数局限（§5 已扩充至 668 字：统计不确定性、任务难度、版本边界）；附录含 v1.1 版本边界说明
 - [x] 正文未引 near 数字；附录注明 v1.1 为 post-hoc 分层补充、不进入主表
 - [x] 未跨版本比较 AUC/AP
 - [x] 参考文献 DOI/ISBN/URL/页码/访问日期已补齐（`theory-note.md` §8）
