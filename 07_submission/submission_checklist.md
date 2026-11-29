@@ -7,8 +7,8 @@
 
 | 文件 | 内容 | 大小 | 状态 |
 |---|---|---|---|
-| `07_submission/topic_report.pdf` | 专题探究论文 PDF（**16 页**，7 图 4 表，公式 OMML 渲染、页码齐全） | 839 KB | ✅ **推荐提交** |
-| `07_submission/human_ai_process_record.pdf` | 人机协作流程记录 PDF（38 页，四成员完整记录） | 675 KB | ✅ **推荐提交** |
+| `07_submission/topic_report.pdf` | 专题探究论文 PDF（**16 页**，7 图 4 表，公式 OMML 渲染、页码齐全） | 842 KB | ✅ **推荐提交** |
+| `07_submission/human_ai_process_record.pdf` | 人机协作流程记录 PDF（**45 页**，四成员完整记录，含 D 的互审与 C 的追加回合） | 718 KB | ✅ **推荐提交** |
 | `07_submission/topic_report.docx` | 论文 Word 源（中文图、宋体/Times New Roman、页码） | 474 KB | ✅ 可编辑备用 |
 | `07_submission/human_ai_process_record.docx` | 流程记录 Word 源 | 62 KB | ✅ 可编辑备用 |
 
