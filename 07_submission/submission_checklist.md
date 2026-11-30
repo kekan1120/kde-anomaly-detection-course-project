@@ -49,7 +49,7 @@
 - [x] 组长确认 v1.0 far-only 主结果口径（`PROJECT_STATUS.md`）
 - [x] B-v1.1 已签署；C 正式 v1.1 结果已产出（`05_results/main_v1_1_near/`），未覆盖 v1.0 冻结结果
 - [x] GitHub 工作树干净、提交文件可打开
-- [ ] 临时文件清理（可选：`__pycache__` 已在 .gitignore）
+- [x] 临时文件清理（2026-11-30 已清理 `__pycache__`；`.gitignore` 已覆盖）
 
 ## 4. 阻塞提交的待办
 
